@@ -8,7 +8,7 @@ export const PAGES: PagesConfig = {
     },
     blog: {
         title: "Blog",
-        subtitle: "Thoughts on physics, philosophy, and music.",
+        subtitle: "Puzzles of words and thoughts.",
         isActive: true,
     },
     publications: {
@@ -17,12 +17,12 @@ export const PAGES: PagesConfig = {
         isActive: true,
     },
     talks: {
-        title: "Talks & Presentations",
+        title: "Talks",
         subtitle: "Public lectures, colloquia, and conference presentations.",
         isActive: true,
     },
     projects: {
-        title: "Code & Projects",
+        title: "Projects",
         subtitle: "Open source contributions and technological experiments.",
         isActive: true,
     },

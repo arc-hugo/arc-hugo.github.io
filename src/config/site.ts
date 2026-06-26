@@ -1,11 +1,11 @@
 import type { SiteConfig, ThemeConfig, SettingsConfig, UmamiAnalyticsConfig, AnalyticsConfig } from "../types";
 
 export const SITE: SiteConfig = {
-    website: "https://shannon.github.io/academic-portfolio-astro/",
-    author: "Claude Shannon",
-    desc: "Personal academic portfolio and blog of Claude Shannon, Father of Information Theory.",
-    title: "Claude Shannon",
-    ogImage: "shannon.webp",
+    website: "https://arc-hugo.github.io/",
+    author: "Hugo Barral",
+    desc: "Personal academic portfolio and blog of Hugo Barral.",
+    title: "Hugo Barral",
+    ogImage: "hbarral.webp",
     postPerPage: 5,
     favicon: "/favicon.svg",
     lang: "en",
@@ -30,7 +30,7 @@ const umami: UmamiAnalyticsConfig = {
 
 export const ANALYTICS: AnalyticsConfig = {
     // Google Analytics 4 Measurement ID (e.g., 'G-XXXXXXXXXX')
-    ga4Id: "",
+    ga4Id: "G-BQZ0ZQMLH6",
     // Umami Analytics configuration
     umami: umami
 };

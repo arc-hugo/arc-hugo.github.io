@@ -8,17 +8,17 @@ import tailwindcss from '@tailwindcss/vite';
 
 // https://astro.build/config
 export default defineConfig({
-  markdown: {
-    remarkPlugins: [remarkMath],
-    rehypePlugins: [rehypeKatex],
-  },
-  build: {
-    inlineStylesheets: 'always'
-  },
-  vite: {
-    plugins: [tailwindcss()],
-  },
-  site: 'https://rubzip.github.io',
-  base: '/academic-portfolio-astro',
-  integrations: [sitemap()],
+    markdown: {
+        remarkPlugins: [remarkMath],
+        rehypePlugins: [rehypeKatex],
+    },
+    build: {
+        inlineStylesheets: 'always'
+    },
+    vite: {
+        plugins: [tailwindcss()],
+    },
+    site: 'https://arc-hugo.github.io',
+    base: '/',
+    integrations: [sitemap()],
 });
